@@ -25,5 +25,5 @@ The router will only update its mappings if there is a redstone signal.
 The router will only update its mappings if there is not a redstone signal.
 
 # Router Updates
-Routers will input energy every 1 to 20 ticks depending on its tier.  
+Routers will input energy every 1 to 20 ticks depending on their tier.  
 A router tells its mappings to update. However, mappings update based off their own update settings.
