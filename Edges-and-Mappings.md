@@ -19,4 +19,14 @@ Transfer amounts change the quantity of items, energy, and fluids being transfer
 A mapping can be updated every 1 to 20 ticks depending on its tier.
 
 ### Filtering
-A mapping can filter items or fluids using the filter slots. Fluids will check to see what fluid is stored in slot’s item. The blacklist option only transfers items/fluids that do not match any filter slots. The whitelist option only transfers items/fluids when they match a filter slot. 
+A mapping can filter items or fluids using the filter slots. Fluids will check to see what fluid is stored in slot’s item. The blacklist option only transfers items/fluids that do not match any filter slots. The whitelist option only transfers items/fluids when they match a filter slot.
+
+### Distribution Scheme
+The distribution scheme changes how the router selects input and output nodes. 
+#### Natural
+Natural start with the first input and output. Each mapping update the next output is selected. When there are no more outputs, the next input is selected and the first output is selected. When there are no inputs and outputs left, the process restarts.
+#### Cyclic
+Cylic will start with the first input and output. Each mapping update it will choose the next input and output. When there are no inputs/outputs left the first input/output will be selected.
+#### Random
+Random will chose a random input and output node for each mapping update.
+ 
