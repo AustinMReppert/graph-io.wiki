@@ -6,3 +6,14 @@ Routers come in basic, advanced, elite, and ultimate tiers. Higher tier routers 
 
 # Transfer costs
 Each item, forge energy, and milliliter transferred requires some amount of energy. Items and fluids used the energy stored in the router. Energy transfers take some percentage of the energy transferred and do not use the router’s energy.  Transferring small amounts of energy may be inefficient. These values may be changed from within the Graph IO sever config.  
+
+# Redstone Mode
+Controls whether the router’s mappings will be updated.
+## Ignored
+The router will update its mappings regardless.
+
+## Active
+The router will only update its mappings if there is a redstone signal.
+
+## Ignored
+The router will only update its mappings if there is not a redstone signal.
