@@ -7,6 +7,10 @@ Routers come in basic, advanced, elite, and ultimate tiers. Higher tier routers 
 # Transfer costs
 Each item, forge energy, and milliliter transferred requires some amount of energy. Items and fluids used the energy stored in the router. Energy transfers take some percentage of the energy transferred and do not use the router’s energy.  Transferring small amounts of energy may be inefficient. These values may be changed from within the Graph IO sever config.  
 
+# Router Updates
+Routers will input energy every 1 to 20 ticks depending on its tier.  
+A router's mappings update asynchronouse of the router
+
 ## Router Settings
 
 ## Redstone Mode
@@ -19,3 +23,7 @@ The router will only update its mappings if there is a redstone signal.
 
 ### Ignored
 The router will only update its mappings if there is not a redstone signal.
+
+# Router Updates
+Routers will input energy every 1 to 20 ticks depending on its tier.  
+A router tells its mappings to update. However, mappings update based off their own update settings.
